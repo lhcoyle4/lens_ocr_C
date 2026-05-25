@@ -1,0 +1,6 @@
+{
+    "shortcuts": {
+        "ocr_to_clipboard": "<alt>+<ctrl>+o",
+        "ocr_and_search": "<alt>+<ctrl>+s"
+    }
+}
